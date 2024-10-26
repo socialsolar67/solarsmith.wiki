@@ -30,11 +30,7 @@ While the cost of solar panel installation has decreased over the years, it is s
 
 Selecting a reliable solar panel provider is crucial to the longevity and efficiency of your solar energy system. Quality solar panels come with extended warranties, usually around 25 years, and reputable manufacturers stand by their products and offer robust support. Choosing an experienced installer is equally important, as proper installation ensures optimal panel performance and system efficiency.
 
-In regions with high solar energy adoption, such as Delhi, the market has grown rapidly, with numerous options for reputable [solar panel manufacturers in Delhi](https://www.solarsmiths.com/). These manufacturers provide various products and services to meet the needs of residential customers, from high-efficiency panels to installs
-
-Selecting a reliable solar panel provider is crucial to the longevity and efficiency of your solar energy system. Quality solar panels come with extended warranties, usually around 25 years, and reputable manufacturers stand by their products and offer robust support. Choosing an experienced installer is equally important, as proper installation ensures optimal panel performance and system efficiency.
-
-In regions with high solar energy adoption, such as Delhi, the market has grown rapidly, with numerous options for reputable [solar panel manufacturers in Delhi](https://www.solarsmiths.com/). These manufacturers provide various products and services to meet the needs of residential customers, from high-efficiency panels to installation services. By choosing a reputable local provider, homeowners in Delhi and similar regions can benefit from reliable support and guidance tailored to their climate and energy needs.
+In regions with high solar energy adoption, such as Delhi, the market has grown rapidly, with numerous options for reputable [solar panel manufacturers in Delhi](https://www.solarsmiths.com/). These manufacturers provide various products and services to meet the needs of residential customers, from high-efficiency panels to installs.
 
 ### The Solar Panel Installation Process
 The process of installing solar panels typically begins with a consultation and site assessment to determine system requirements. Once a system size and type have been decided, an installer will develop a design tailored to the home’s unique layout and energy requirements. This design will include panel placement, electrical wiring, and inverter configuration.
